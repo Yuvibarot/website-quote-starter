@@ -1,0 +1,9 @@
+{
+  "currency": "INR",
+  "packageFee": 24000,
+  "includedPages": 5,
+  "requestedPages": 6,
+  "extraPageFee": 2500,
+  "items": [{ "name": "SEO setup", "fee": 3500 }],
+  "depositPercent": 50
+}
